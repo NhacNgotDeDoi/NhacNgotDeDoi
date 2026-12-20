@@ -1,22 +1,38 @@
-${\textsf{\color{#C4CB85} Nơi}}$
-${\textsf{\color{#C9CD88} nhân}}$
-${\textsf{\color{#CFCF8A} gian}}$
-${\textsf{\color{#D4D18D} sum}}$
-${\textsf{\color{#D9D390} vầy}}$
+${\textsf{\color{#C4CB85} Hãy}}$
+${\textsf{\color{#CACD88} đi}}$
+${\textsf{\color{#D0CF8B} tìm}}$
+${\textsf{\color{#D5D28E} tờ}}$
+${\textsf{\color{#DBD491} giấy}}$
+${\textsf{\color{#E1D694} xanh}}$
+${\textsf{\color{#E7D896} trong}}$
+${\textsf{\color{#EDDB99} vần}}$
+${\textsf{\color{#F2DD9C} thơ}}$
 
-${\textsf{\color{#DFD592} Anh}}$
-${\textsf{\color{#E4D795} có}}$
-${\textsf{\color{#E9D998} nghe}}$
-${\textsf{\color{#EEDB9A} thấy?}}$
+${\textsf{\color{#F8DF9F} Để}}$
+${\textsf{\color{#F5DA9C} về}}$
+${\textsf{\color{#F3D699} sau}}$
+${\textsf{\color{#F1D196} không}}$
+${\textsf{\color{#EECD92} quá}}$
+${\textsf{\color{#ECC88F} tham}}$
+${\textsf{\color{#E9C48C} lam}}$
+${\textsf{\color{#E7BF89} u}}$
+${\textsf{\color{#E4BB86} mờ}}$
 
-${\textsf{\color{#F4DD9D} Tiếng}}$
-${\textsf{\color{#F8DE9E} réo}}$
-${\textsf{\color{#F5DA9C} gọi}}$
-${\textsf{\color{#F3D699} tâm}}$
-${\textsf{\color{#F1D296} hồn}}$
+${\textsf{\color{#E2B683} Có}}$
+${\textsf{\color{#DFB280} dealer}}$
+${\textsf{\color{#DDAD7C} nào}}$
+${\textsf{\color{#DAA877} kiếm}}$
+${\textsf{\color{#D8A473} cho}}$
+${\textsf{\color{#D59F6E} cô}}$
+${\textsf{\color{#D29A6A} bạn}}$
+${\textsf{\color{#D09566} thân}}$
 
-${\textsf{\color{#EFCE93} Ngân}}$
-${\textsf{\color{#ECCA90} vang}}$
-${\textsf{\color{#EAC68D} đâu}}$
-${\textsf{\color{#E8C18A} đây}}$
+
+${\textsf{\color{#CD9161} Để}}$
+${\textsf{\color{#CA8C5D} về}}$
+${\textsf{\color{#C88758} sau}}$
+${\textsf{\color{#C58254} không}}$
+${\textsf{\color{#C27E50} quá}}$
+${\textsf{\color{#C0794B} cô}}$
+${\textsf{\color{#BD7447} đơn}}$
 

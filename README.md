@@ -1,5 +1,4 @@
 <p align="center">
-
 ${\textsf{\color{#C4CB85} Một}}$
 ${\textsf{\color{#DBD491} bài}}$
 ${\textsf{\color{#F2DD9C} ca}}$

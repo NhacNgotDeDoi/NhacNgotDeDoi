@@ -19,3 +19,25 @@ ${\textsf{\color{#F8DF9F} tham}}$
 ${\textsf{\color{#F4D99B} lam}}$
 ${\textsf{\color{#F0D296} u}}$
 ${\textsf{\color{#ECCA90} mờ}}$
+
+<br>
+
+${\textsf{\color{#E7C28B} Có}}$
+${\textsf{\color{#E3BA85} dealer}}$
+${\textsf{\color{#DFB17F} nào}}$
+${\textsf{\color{#DBA878} kiếm}}$
+${\textsf{\color{#D79F70} cho}}$
+${\textsf{\color{#D29668} cô}}$
+${\textsf{\color{#CE8E60} bạn}}$
+${\textsf{\color{#CA8658} thân}}$
+
+
+<br>
+
+${\textsf{\color{#C78255} Để}}$
+${\textsf{\color{#C57F52} về}}$
+${\textsf{\color{#C47D50} sau}}$
+${\textsf{\color{#C27B4D} không}}$
+${\textsf{\color{#C0784B} quá}}$
+${\textsf{\color{#BF7649} cô}}$
+${\textsf{\color{#BD7447} đơn}}$

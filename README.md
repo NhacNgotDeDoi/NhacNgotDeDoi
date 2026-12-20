@@ -1,1 +1,9 @@
-${\textsf{\color{#C4CB85} Hãy}}$${\textsf{\color{#C7CE87} đi}}$${\textsf{\color{#CAD08A} tìm}}$${\textsf{\color{#CDD38C} tờ}}$${\textsf{\color{#D0D58F} giấy}}$${\textsf{\color{#D3D891} xanh}}$${\textsf{\color{#D6DA94} trong}}${\textsf{\color{#D9DD96} vần}}$${\textsf{\color{#DCE099} thơ}}$
+${\textsf{\color{#C4CB85} Hãy}}$
+${\textsf{\color{#C7CE87} đi}}$
+${\textsf{\color{#CAD08A} tìm}}$
+${\textsf{\color{#CDD38C} tờ}}$
+${\textsf{\color{#D0D58F} giấy}}$
+${\textsf{\color{#D3D891} xanh}}$
+${\textsf{\color{#D6DA94} trong}}$
+${\textsf{\color{#D9DD96} vần}}$
+${\textsf{\color{#DCE099} thơ}}$

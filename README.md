@@ -1,3 +1,4 @@
+<p align="center">
 ${\textsf{\color{#C4CB85} Hãy}}$
 ${\textsf{\color{#C7CE87} đi}}$
 ${\textsf{\color{#CAD08A} tìm}}$
@@ -8,8 +9,7 @@ ${\textsf{\color{#D6DA94} trong}}$
 ${\textsf{\color{#D9DD96} vần}}$
 ${\textsf{\color{#DCE099} thơ}}$
 
-<br>
-
+<p align="center">
 ${\textsf{\color{#DFE29B} Để}}$
 ${\textsf{\color{#E3E49D} về}}$
 ${\textsf{\color{#E8E49E} sau}}$
@@ -20,8 +20,8 @@ ${\textsf{\color{#F4D99B} lam}}$
 ${\textsf{\color{#F0D296} u}}$
 ${\textsf{\color{#ECCA90} mờ}}$
 
-<br>
 
+<p align="center">
 ${\textsf{\color{#E7C28B} Có}}$
 ${\textsf{\color{#E3BA85} dealer}}$
 ${\textsf{\color{#DFB17F} nào}}$
@@ -31,9 +31,7 @@ ${\textsf{\color{#D29668} cô}}$
 ${\textsf{\color{#CE8E60} bạn}}$
 ${\textsf{\color{#CA8658} thân}}$
 
-
-<br>
-
+<p align="center">
 ${\textsf{\color{#C78255} Để}}$
 ${\textsf{\color{#C57F52} về}}$
 ${\textsf{\color{#C47D50} sau}}$

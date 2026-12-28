@@ -26,6 +26,4 @@
     ${\textsf{\color{#E0BB7F} chơi}}$
     ${\textsf{\color{#E7C68A} đàn}}$
 
-    
-<p align="right">
 <img src="Untitled design (17)-Photoroom.png" width="200" height="250">

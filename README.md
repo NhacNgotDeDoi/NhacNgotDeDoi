@@ -1,12 +1,9 @@
 <p align="center">
 ${\textsf{\color{#B6763F} Lại}}$
-${\textsf{\color{#B97B44} mà}}$
-${\textsf{\color{#BD8149} nghe}}$
-${\textsf{\color{#C0864E} bài}}$
-${\textsf{\color{#EBC78E} hát}}$
-${\textsf{\color{#E4BA85}   }}$
-${\textsf{\color{#DBAA79} ca}}$
-${\textsf{\color{#D19868} sĩ}}$
-${\textsf{\color{#C78658} hết}}$
-${\textsf{\color{#BD7447} thời}}$
+${\textsf{\color{#BD814A} mà}}$
+${\textsf{\color{#C48D54} nghe}}$
+${\textsf{\color{#CB985F} bài}}$
+${\textsf{\color{#D2A46A} hát}}$
+${\textsf{\color{#E0BB7F} cho}}$
+${\textsf{\color{#E7C68A} em}}$
 

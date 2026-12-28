@@ -1,6 +1,6 @@
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=NhacNgotDeDoi&label=Kẹo.con&color=E29E56&style=for-the-badge&base=1000">
+<img src="https://komarev.com/ghpvc/?username=NhacNgotDeDoi&label=Kẹo.con&color=E29E56&style=flat-square&base=1000">
 
 
 

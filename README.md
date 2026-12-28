@@ -27,4 +27,4 @@
     ${\textsf{\color{#E7C68A} đàn}}$
     <p align="center">    
 <p align="right">
-<img src="Untitled design (17)-Photoroom.png" width="200" height="300">
+<img src="Untitled design (17)-Photoroom.png" width="500" height="650">

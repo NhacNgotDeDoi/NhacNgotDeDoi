@@ -25,5 +25,6 @@
     ${\textsf{\color{#D9AF75} tay}}$
     ${\textsf{\color{#E0BB7F} chơi}}$
     ${\textsf{\color{#E7C68A} đàn}}$
-
-<img src="Untitled design (17)-Photoroom.png" width="200" height="250">
+    
+  <p align="right">
+<img src="Untitled design (17)-Photoroom.png" width="200" height="300">

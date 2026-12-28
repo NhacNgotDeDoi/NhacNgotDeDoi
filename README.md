@@ -1,4 +1,7 @@
 <p align="center">
+  <p align="left">
+    <p></p>
+  
 ${\textsf{\color{#B6763F} Lại}}$
 ${\textsf{\color{#BD814A} mà}}$
 ${\textsf{\color{#C48D54} nghe}}$
@@ -7,7 +10,6 @@ ${\textsf{\color{#D2A46A} hát}}$
 ${\textsf{\color{#E0BB7F} cho}}$
 ${\textsf{\color{#E0BB7F} em}}$
 
-<p align="center">
 ${\textsf{\color{#B6763F} Xin}}$
 ${\textsf{\color{#BD814A} đừng}}$
 ${\textsf{\color{#C48D54} trách}}$
@@ -16,7 +18,6 @@ ${\textsf{\color{#D2A46A} không}}$
 ${\textsf{\color{#E0BB7F} hát}}$
 ${\textsf{\color{#E7C68A} hay}}$
 
-<p align="center">
 ${\textsf{\color{#B6763F} Đừng}}$
 ${\textsf{\color{#BD814A} trách}}$
 ${\textsf{\color{#C48D54} anh}}$

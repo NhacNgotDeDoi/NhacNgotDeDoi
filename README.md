@@ -1,5 +1,5 @@
 <p align="center">
-  <p align="left">
+  <p align="right">
    
   ${\textsf{\color{#B6763F} Lại}}$
   ${\textsf{\color{#BD814A} mà}}$
@@ -25,6 +25,3 @@
     ${\textsf{\color{#D9AF75} tay}}$
     ${\textsf{\color{#E0BB7F} chơi}}$
     ${\textsf{\color{#E7C68A} đàn}}$
-    <p align="center">    
-<p align="right">
-<img src="Untitled design (17)-Photoroom.png" width="500" height="650">

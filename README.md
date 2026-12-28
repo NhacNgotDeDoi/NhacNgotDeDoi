@@ -1,3 +1,5 @@
+
+<p align="center">
 <img src="https://komarev.com/ghpvc/?username=NhacNgotDeDoi&https://img.shields.io/badge/k%E1%BA%B9o%20con-f?style=flat-square&label=k%E1%BA%B9o%20con&labelColor=%23CD9B62">
 
 

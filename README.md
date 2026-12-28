@@ -1,7 +1,7 @@
 <p align="center">
   <p align="left">
     <p></p>
-  
+      <p align="center">  
 ${\textsf{\color{#B6763F} Lại}}$
 ${\textsf{\color{#BD814A} mà}}$
 ${\textsf{\color{#C48D54} nghe}}$

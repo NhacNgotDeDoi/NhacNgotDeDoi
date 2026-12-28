@@ -1,6 +1,7 @@
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=NhacNgotDeDoi& https://img.shields.io/badge/k%E1%BA%B9o%20con-f?style=flat-square&label=K%E1%BA%B9o%20con&labelColor=%23CD9B62&color=%23CD9B62">
+<img src="https://komarev.com/ghpvc/?username=NhacNgotDeDoi&https://img.shields.io/badge/k%E1%BA%B9o%20con-f?style=flat-square&label=K%E1%BA%B9o%20con&labelColor=%23CD9B62&color=%23CD9B62">
+
 
 
 

@@ -1,6 +1,8 @@
 <p align="center">
+  <p align="left"
+    "<img src="Unitled design (17)-Photoroom.png">
   <p align="right">
-   
+    
 ${\textsf{\color{#B6763F} Lại}}$
 ${\textsf{\color{#BD814A} mà}}$
 ${\textsf{\color{#C48D54} nghe}}$

@@ -5,5 +5,5 @@ ${\textsf{\color{#C48D54} nghe}}$
 ${\textsf{\color{#CB985F} bài}}$
 ${\textsf{\color{#D2A46A} hát}}$
 ${\textsf{\color{#E0BB7F} cho}}$
-${\textsf{\color{#E7C68A} em}}$
+${\textsf{\color{#E0BB7F} em}}$
 

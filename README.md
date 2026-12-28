@@ -7,3 +7,19 @@ ${\textsf{\color{#D2A46A} hát}}$
 ${\textsf{\color{#E0BB7F} cho}}$
 ${\textsf{\color{#E0BB7F} em}}$
 
+${\textsf{\color{#B6763F} Xin}}$
+${\textsf{\color{#BD814A} đừng}}$
+${\textsf{\color{#C48D54} trách}}$
+${\textsf{\color{#CB985F} anh}}$
+${\textsf{\color{#D2A46A} không}}$
+${\textsf{\color{#E0BB7F} hát}}$
+${\textsf{\color{#E7C68A} hay}}$
+
+${\textsf{\color{#B6763F} Đừng}}$
+${\textsf{\color{#BD814A} trách}}$
+${\textsf{\color{#C48D54} anh}}$
+${\textsf{\color{#CB985F} không}}$
+${\textsf{\color{#D2A46A} khéo}}$
+${\textsf{\color{#D9AF75} tay}}$
+${\textsf{\color{#E0BB7F} chơi}}$
+${\textsf{\color{#E7C68A} đàn}}$
